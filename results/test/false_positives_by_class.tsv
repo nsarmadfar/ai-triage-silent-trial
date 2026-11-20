@@ -1,0 +1,4 @@
+mol_class	n	referred	referral_rate	share_of_false_positives
+MMRd	432	183	0.4236	0.5351
+NSMP	857	128	0.1494	0.3743
+p53abn	290	31	0.1069	0.0906

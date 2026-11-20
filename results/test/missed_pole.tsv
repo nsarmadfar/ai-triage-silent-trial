@@ -1,0 +1,11 @@
+centre	patient_id	age	histotype	grade	stage	p
+E3	R02807	53.0	non-endometrioid	high	I-II	0.0007
+E3	R02685	73.0	endometrioid	high	III-IV	0.0013
+E2	R02196	64.0	endometrioid	low	I-II	0.003
+E3	R02722	59.0	non-endometrioid	high	I-II	0.0044
+E2	R02223	62.0	non-endometrioid	high	I-II	0.0077
+E3	R02714	64.0	endometrioid	low	I-II	0.011
+E4	R03002	61.0	endometrioid	high	I-II	0.0112
+E3	R02905	42.0	non-endometrioid	high	I-II	0.0119
+E3	R02755	62.0	endometrioid	high	III-IV	0.0139
+E2	R02290	69.0	endometrioid	high	I-II	0.0208

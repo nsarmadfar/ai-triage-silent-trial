@@ -1,0 +1,13 @@
+centre	strategy	mean_sensitivity	sens_p05	share_below_090	mean_tests_avoided	median_local_pole
+E1	fixed	1.0	1.0	0.0	0.7161	13.0
+E1	recal	0.9998	1.0	0.0	0.6965	13.0
+E1	quantile	1.0	1.0	0.0	0.7313	13.0
+E2	fixed	0.8907	0.8333	0.608	0.8418	9.0
+E2	recal	0.9308	0.875	0.192	0.7885	9.0
+E2	quantile	0.9605	0.9333	0.016	0.7227	9.0
+E3	fixed	0.7868	0.6921	0.964	0.7567	11.0
+E3	recal	0.7722	0.65	0.968	0.7838	11.0
+E3	quantile	0.8429	0.7139	0.774	0.6994	11.0
+E4	fixed	0.9535	0.8889	0.09	0.5497	11.0
+E4	recal	0.9091	0.7778	0.384	0.6919	11.0
+E4	quantile	0.8873	0.75	0.478	0.722	11.0

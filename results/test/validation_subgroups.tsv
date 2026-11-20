@@ -1,0 +1,7 @@
+group	n	n_pole	auc	auc_lo	auc_hi	median_p	q90_p
+histotype=endometrioid	1417	108	0.9531	0.9344	0.9687		
+histotype=non-endometrioid	283	13	0.8544	0.7578	0.9379		
+mol_class=MMRd	432	0				0.0129	0.3125
+mol_class=NSMP	857	0				0.0013	0.0416
+mol_class=POLEmut	121	121				0.6073	0.9827
+mol_class=p53abn	290	0				0.0007	0.0261

@@ -1,0 +1,4 @@
+term	log_odds_missed	lo	hi	p
+const	-2.8746	-3.7227	-2.0265	0.0
+age_per_10y	-0.1834	-0.8439	0.477	0.5862
+non_endometrioid	1.9826	0.5361	3.4292	0.0072

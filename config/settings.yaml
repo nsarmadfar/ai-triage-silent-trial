@@ -1,0 +1,25 @@
+# Settings for the analysis. The simulation has its own parameters in
+# scripts/simulate_study.py, so that the analysis cannot "see" them.
+
+validation:
+  n_boot: 1000              # bootstrap resamples for confidence intervals
+  calibration_bins: 10      # bins for the calibration plot
+
+thresholds:
+  target_sensitivity: 0.95  # rule-out threshold: below it, no DNA test
+  local_set_size: 150       # first cases of a new centre used to adapt the threshold
+  n_local_repeats: 500      # how often a different local set is drawn
+
+silent_trial:
+  result_delay_months: 1    # DNA test result comes back one month after the slide
+  z_flag_single: 3.0        # flag a month when the mean score moves this many SE
+  z_flag_double: 2.0        # or this many SE two months in a row
+  rolling_months: 3         # window for the label-based sensitivity check
+
+# Costs are rough assumptions to show how the comparison works, not taken
+# from a costing study. A health economist would replace them.
+costs:
+  dna_test_eur: 300                 # POLE sequencing per patient
+  scan_and_ai_eur: 25               # scanning one slide and running the model
+  missed_pole_overtreatment_p: 0.5  # share of missed POLEmut patients who then get adjuvant therapy they did not need
+  overtreatment_eur: 12000          # cost of that adjuvant therapy

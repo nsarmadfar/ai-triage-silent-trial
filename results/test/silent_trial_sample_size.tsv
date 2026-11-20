@@ -1,0 +1,5 @@
+true_sensitivity	lower_bound_above	pole_needed	patients_needed_at_7pct
+0.95	0.85	45	643
+0.95	0.9	127	1815
+0.97	0.85	34	486
+0.97	0.9	69	986

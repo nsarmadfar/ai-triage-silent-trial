@@ -1,0 +1,10 @@
+subgroup	n_pole	sensitivity	sens_lo	sens_hi
+histotype=endometrioid	108	0.9444	0.8841	0.9743
+histotype=non-endometrioid	13	0.6923	0.4237	0.8732
+grade=high	64	0.875	0.7723	0.9353
+grade=low	57	0.9649	0.8808	0.9903
+stage=I-II	96	0.9167	0.8441	0.9572
+stage=III-IV	25	0.92	0.7503	0.9778
+age_group=<60	41	0.9268	0.8057	0.9748
+age_group=60-70	47	0.8723	0.7483	0.9402
+age_group=>70	33	0.9697	0.8468	0.9946
