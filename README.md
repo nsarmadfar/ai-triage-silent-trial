@@ -2,13 +2,17 @@
 
 Checking whether an AI triage model for POLE testing in endometrial cancer is ready for the clinic. It covers external validation in several centres, choosing and adjusting the decision threshold, a simulated silent trial with drift monitoring, and a simple cost comparison.
 
+## How this project was made
+
+I made this project with the help of Claude, an AI assistant from Anthropic. I chose the question. Claude designed the analysis, wrote the code and the tests, and wrote the first version of this README. I read the results and figures, checked whether they made biological sense, and asked for changes when something looked wrong. When this README says "I", it means this shared work, but the code and most of the analysis choices are Claude's.
+
 ## Why
 
 Endometrial cancer is divided into four molecular groups: POLEmut, MMRd, p53abn and NSMP. Patients with a POLE mutation have a very good prognosis and can often skip adjuvant therapy. Only a DNA test can confirm the mutation, and many hospitals cannot test every patient. Deep learning models can predict the molecular group from an H&E slide (Fremond et al. 2023 used more than 2,000 slides from the PORTEC trials and other cohorts). The LUMC group wants to use such a model, POLARIX, as a first screen, so that only the patients the model flags go on to the DNA test.
 
-Having a good model is one thing. Before it can decide that a real patient does not need a DNA test, someone has to check that it still works in another hospital with another scanner and staining protocol, decide where the threshold goes, find out what to do when it does not work as well somewhere else, notice when something changes after it is in use, and see whether it saves money. I wanted to go through these steps myself, so I wrote everything from scratch.
+Having a good model is one thing. Before it can decide that a real patient does not need a DNA test, someone has to check that it still works in another hospital with another scanner and staining protocol, decide where the threshold goes, find out what to do when it does not work as well somewhere else, notice when something changes after it is in use, and see whether it saves money. I wanted to see each of these steps in detail, so the code builds them from scratch instead of using a ready-made package.
 
-I do not have whole-slide images or a real model, and I could not find a public data set with model scores and POLE results from several centres. So I simulated a model whose behaviour I control, built in the problems I expected, and checked whether the analysis finds them.
+I do not have whole-slide images or a real model, and I could not find a public data set with model scores and POLE results from several centres. So the project simulates a model whose behaviour is known, builds in the problems we expected, and checks whether the analysis finds them.
 
 ## Questions
 
